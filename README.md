@@ -7,10 +7,6 @@
 
 - 💬 Ask me about **Data Analytics & Engineering, Business Intelligence, Machine Learning, GenAI, Content Creation**
 
-- 📫 How to reach me **sushmasreeramachandra@gmail.com**
-
-- 📄 Know about my experiences [Sushma Sree CV](https://drive.google.com/file/d/1KKSyRHUP1MqKAJieSwOiXVGXcnhv9Wje/view?usp=sharing)
-
 
 ### 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com](https://www.linkedin.com/in/sushmasreeramachandra/)) 
